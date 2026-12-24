@@ -1,0 +1,1 @@
+Build request: compile current MINI WAR AS Android project for inspection. This file can be removed after validation.
